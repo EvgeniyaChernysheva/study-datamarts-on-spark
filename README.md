@@ -44,24 +44,24 @@ ETL-процессы реализованы в `Apache Airflow`.
 - `/src/csvs` - исходник справочника городов.
 
 ### Каталоги проекта на HDFS
-* RAW:
-/user/master/data/geo/events
+* `RAW:`
+`/user/master/data/geo/events`
 Данные хранятся в формате parquet.
-<br>
-* ODS/Data Sandbox (Test):
-    * /user/my_user/data/geo/events/...
-    * /user/my_user/data/geo/analytics/...
+
+* `ODS/Data Sandbox (Test):`
+    * `/user/my_user/data/geo/events/...`
+    * `/user/my_user/data/geo/analytics/...`
 Данные хранятся в формате parquet, справочник городов в формате csv.
 
 ### Периодичность обновления
 Витрины хранятся на слое ODS/Data Sandbox и обновляются со следующей периодичностью:
 
-* Каталог /user/my_user/data/geo/events/:
+* Каталог `/user/my_user/data/geo/events/:`
 
     Данные загружаются один раз за нужную заказчику глубину. Далее обновление происходит ежедневно (для событий за предыдущий день проставляются zone_id).
 Данные секционированы по дням (/date=YYYYMMDD).
-<br>
-* Каталог /user/my_user/data/geo/analytics/:
+
+* Каталог `/user/my_user/data/geo/analytics/:`
 
     * Витрина `user_cities` - ежемесячно первого числа месяца (глубина пересчета 3 месяца).
 Данные секционированы по дате расчета (/date=YYYYMMDD). 
