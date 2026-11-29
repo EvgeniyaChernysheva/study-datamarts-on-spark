@@ -44,12 +44,11 @@ ETL-процессы реализованы в `Apache Airflow`.
 - `/src/csvs` - исходник справочника городов.
 
 ### Каталоги проекта на HDFS
-* `RAW:`
+* RAW:
 /user/master/data/geo/events
 Данные хранятся в формате parquet.
 <br>
-* `ODS/Data Sandbox (Test):`
-
+* ODS/Data Sandbox (Test):
     * /user/my_user/data/geo/events/...
     * /user/my_user/data/geo/analytics/...
 Данные хранятся в формате parquet, справочник городов в формате csv.
